@@ -1,0 +1,45 @@
+{
+  "checkedAt": "2026-12-03",
+  "google": {
+    "verified": true,
+    "method": "Direct public Google Maps verification",
+    "csvName": "鰻流（うなる）北新地 うなぎランチ",
+    "weeklyHours": {
+      "日曜日の営業時間": "12:00-14:00, 18:00-23:00",
+      "月曜日の営業時間": "",
+      "火曜日の営業時間": "12:00-14:00, 18:00-23:00",
+      "水曜日の営業時間": "12:00-14:00, 18:00-23:00",
+      "木曜日の営業時間": "12:00-14:00, 18:00-23:00",
+      "金曜日の営業時間": "12:00-14:00, 18:00-23:00",
+      "土曜日の営業時間": "12:00-14:00, 18:00-23:00"
+    },
+    "checkedDate": "2026-12-03",
+    "source": "https://www.google.com/maps?cid=8409017826539590018"
+  },
+  "sources": [
+    "https://www.google.com/maps?cid=8409017826539590018",
+    "https://restaurant.ikyu.com/147610",
+    "https://tabelog.com/osaka/A2701/A270101/27141883/",
+    "https://www.instagram.com/unaru.2023/"
+  ],
+  "photoSource": {
+    "folder": "1c2urA8WgNjmlCTRsoO54Zc7MvArYJjUv",
+    "hero": {
+      "driveId": "1lEOvY6aGm322-zLOOMgI8rzUTKUTYUvX",
+      "title": "a8443542bba06f66096fe321d632591a (11).jpg",
+      "width": 660,
+      "height": 370
+    },
+    "detail": {
+      "driveId": "11iUtJ06Fz9vyIRE_mQLhKKQO_Fmr_DAp",
+      "title": "C11E56A0-B5F1-4DCB-991E-B1C15A00139A.jpeg",
+      "width": 1054,
+      "height": 1400
+    }
+  },
+  "omissions": [
+    "夜は別屋号『深夜食堂しまながし』営業との投稿あり。鰻流として夜の時間を一律に断定せず電話相談表記。",
+    "Instagram URLはGoogle投稿・既存店舗資料由来。直接HTTPは環境DNS制限、Web経由もInstagram取得不可のためプロフィール本文は未検証。公開前の最終URL確認は親へ引き継ぎ。",
+    "通常営業時間はGoogle CSVを優先しJP・ENを統一。公式・予約媒体の差分は顧客向け本文に調査報告として掲載しない。"
+  ]
+}
